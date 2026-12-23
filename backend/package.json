@@ -14,17 +14,17 @@
     "format": "biome check --write ."
   },
   "dependencies": {
-    "@fastify/rate-limit": "^11.2.1",
-    "fastify": "^5.12.7",
-    "fflate": "0.8.3",
+    "@fastify/rate-limit": "^11.3.0",
+    "fastify": "^5.12.10",
+    "fflate": "0.8.4",
     "jpeg-js": "0.4.4",
-    "nodemailer": "^10.1.1",
-    "pdfjs-dist": "6.3.289"
+    "nodemailer": "^10.6.8",
+    "pdfjs-dist": "6.5.438"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
+    "@biomejs/biome": "^2.6.11",
     "@types/node": "^24.19.2",
     "@types/nodemailer": "^8.0.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
